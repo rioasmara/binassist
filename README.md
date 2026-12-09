@@ -1,5 +1,5 @@
 # BinAssist
-Author: **Jason Tang**
+Author: **Jason Tang and Modified by Rio**
 
 _A comprehensive LLM-powered Binary Ninja plugin for intelligent binary analysis and reverse engineering._
 
