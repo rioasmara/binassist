@@ -52,8 +52,8 @@ except ImportError:
 # OAuth Configuration - Official Gemini CLI Client (installed app - safe to embed)
 # ============================================================================
 
-OAUTH_CLIENT_ID = "681255809395-oo8ft2oprdrnp9e3aqf6av3hmdib135j.apps.googleusercontent.com"
-OAUTH_CLIENT_SECRET = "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"
+OAUTH_CLIENT_ID = "XXXXXX.apps.googleusercontent.com"
+OAUTH_CLIENT_SECRET = "XXXXXXX"
 
 OAUTH_AUTH_ENDPOINT = "https://accounts.google.com/o/oauth2/v2/auth"
 OAUTH_TOKEN_ENDPOINT = "https://oauth2.googleapis.com/token"
